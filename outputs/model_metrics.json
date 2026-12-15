@@ -1,0 +1,78 @@
+{
+  "trained_at": "2026-12-03T15:19:29",
+  "dataset_file": "phishing_dataset.csv",
+  "rows_total": 235362,
+  "rows_phishing": 100512,
+  "rows_legitimate": 134850,
+  "rows_train": 188289,
+  "rows_test": 47073,
+  "n_trees": 200,
+  "metrics": {
+    "accuracy": 0.9959637159305759,
+    "precision": 0.9987476832139458,
+    "recall": 0.9917922698104761,
+    "f1": 0.9952578245894275
+  },
+  "confusion_matrix": [
+    [
+      26945,
+      25
+    ],
+    [
+      165,
+      19938
+    ]
+  ],
+  "classification_report": {
+    "Legitimate": {
+      "precision": 0.9939136849870897,
+      "recall": 0.9990730441230997,
+      "f1-score": 0.9964866863905325,
+      "support": 26970.0
+    },
+    "Phishing": {
+      "precision": 0.9987476832139458,
+      "recall": 0.9917922698104761,
+      "f1-score": 0.9952578245894275,
+      "support": 20103.0
+    },
+    "accuracy": 0.9959637159305759,
+    "macro avg": {
+      "precision": 0.9963306841005177,
+      "recall": 0.995432656966788,
+      "f1-score": 0.9958722554899799,
+      "support": 47073.0
+    },
+    "weighted avg": {
+      "precision": 0.9959780927442857,
+      "recall": 0.9959637159305759,
+      "f1-score": 0.9959618885491454,
+      "support": 47073.0
+    }
+  },
+  "classification_report_text": "              precision    recall  f1-score   support\n\n  Legitimate       0.99      1.00      1.00     26970\n    Phishing       1.00      0.99      1.00     20103\n\n    accuracy                           1.00     47073\n   macro avg       1.00      1.00      1.00     47073\nweighted avg       1.00      1.00      1.00     47073\n",
+  "feature_importance": {
+    "uses_https": 0.42724507525091066,
+    "path_length": 0.2471626297693725,
+    "digit_ratio": 0.06951808453265472,
+    "num_digits": 0.0691899856480263,
+    "url_length": 0.05899599926271069,
+    "hostname_length": 0.02719221092179903,
+    "num_subdomains": 0.025317740959307472,
+    "num_hyphens": 0.019543284468785154,
+    "suspicious_tld": 0.017702193064800874,
+    "num_dots": 0.01357007655337696,
+    "hyphen_in_domain": 0.010739837201208266,
+    "domain_has_digits_and_letters": 0.005372109861389712,
+    "num_special_chars": 0.003937267785191892,
+    "suspicious_word_count": 0.003432315078785594,
+    "num_equals": 0.0003554082902890916,
+    "num_question": 0.00028972181183779973,
+    "num_at": 0.00024935243025087664,
+    "is_shortener": 0.00010384492766614082,
+    "num_double_slash": 4.119438310210981e-05,
+    "has_punycode": 4.1037566372383394e-05,
+    "has_ip_address": 6.302321617569903e-07,
+    "has_port": 0.0
+  }
+}
